@@ -219,7 +219,7 @@ function clon(x){return JSON.parse(JSON.stringify(x));}
 
 var COLORES=['#2F7D6B','#C0843A','#4F6FA8','#A8506B','#6C8A3C','#8A5FB0','#3D8FA3','#B5662F','#5B6F78','#9C8B2E','#7A4E3A','#3F5E9C','#2E8C5A','#B0476F'];
 var CATS_BASE=['Supermercado','Comida fuera','Transporte','Vivienda','Cuentas y servicios','Salud','Mascota','Ocio','Ropa y cuidado personal','Educación','Suscripciones','Otros'];
-var MEDIOS=['Débito','Crédito','Efectivo','Transferencia'];
+var MEDIOS=['Débito','Crédito','Efectivo','Transferencia','Otro'];
 
 var S={
   cats:CATS_BASE.map(function(n,i){return {id:'c'+i,nombre:n,color:COLORES[i%COLORES.length]};}),
